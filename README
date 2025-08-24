@@ -1,0 +1,9 @@
+cd "C:\Users\sandr\OneDrive - R.I.T Dubai university Rochester Institute of Technology\Desktop\sandra\vishal website\mywebsite"
+
+cd server
+node index.js
+
+cd "C:\Users\sandr\OneDrive - R.I.T Dubai university Rochester Institute of Technology\Desktop\sandra\vishal website\mywebsite"
+
+cd client
+npm start

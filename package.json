@@ -1,0 +1,26 @@
+{
+  "name": "mywebsite",
+  "version": "1.0.0",
+  "description": "cd \"C:\\Users\\sandr\\OneDrive - R.I.T Dubai university Rochester Institute of Technology\\Desktop\\sandra\\vishal website\\mywebsite\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@react-google-maps/api": "^2.20.7",
+    "axios": "^1.10.0",
+    "bcrypt": "^6.0.0",
+    "bootstrap-icons": "^1.13.1",
+    "lucide-react": "^0.525.0",
+    "react-icons": "^5.5.0",
+    "react-responsive-carousel": "^3.2.23"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11"
+  }
+}
