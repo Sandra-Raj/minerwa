@@ -1,9 +1,9 @@
-cd "C:\Users\sandr\OneDrive - R.I.T Dubai university Rochester Institute of Technology\Desktop\sandra\vishal website\mywebsite"
-
-cd server
+cd "C:\Users\sandr\OneDrive\Documents\GitHub\minerwa\server"
 node index.js
 
-cd "C:\Users\sandr\OneDrive - R.I.T Dubai university Rochester Institute of Technology\Desktop\sandra\vishal website\mywebsite"
-
-cd client
+cd "C:\Users\sandr\OneDrive\Documents\GitHub\minerwa\client"
 npm start
+
+admin user details
+username: sandraraj2003@gmail.com
+password: pass123
